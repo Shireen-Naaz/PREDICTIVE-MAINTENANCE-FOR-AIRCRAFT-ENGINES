@@ -1,0 +1,12 @@
+{
+  "rmse": 16.97048558734936,
+  "mae": 12.553468894958495,
+  "mse": 287.9973810704323,
+  "rmse_ci95": [
+    14.411923050357101,
+    19.478475388758724
+  ],
+  "n_test": 100,
+  "nasa_score": 479.8006177238551,
+  "note": "trained on RUL capped at 125, evaluated against the raw official RUL"
+}

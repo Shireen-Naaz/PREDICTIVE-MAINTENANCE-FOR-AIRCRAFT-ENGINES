@@ -1,0 +1,24 @@
+{
+  "accuracy": 0.98,
+  "precision": 0.9375,
+  "recall": 1.0,
+  "f1": 0.967741935483871,
+  "n_test": 100,
+  "positive_rate_test": 0.3,
+  "confusion_matrix": [
+    [
+      68,
+      2
+    ],
+    [
+      0,
+      30
+    ]
+  ],
+  "roc_auc": 0.998095238095238,
+  "f1_ci95": [
+    0.9166666666666666,
+    1.0
+  ],
+  "selected_model": 3
+}
